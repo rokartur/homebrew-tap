@@ -11,7 +11,7 @@ if release["draft"] or release["prerelease"] or not re.fullmatch(r"v\d+\.\d+\.\d
 version = tag[1:]
 formula = Path("Formula/git-runway.rb")
 if formula.exists():
-    previous = re.search(r'^  version "([\d.]+)"', formula.read_text(), re.M)[1]
+    previous = re.search(r"/download/v([\d.]+)/", formula.read_text())[1]
     if tuple(map(int, previous.split("."))) >= tuple(map(int, version.split("."))):
         sys.exit(0)
 
@@ -19,7 +19,6 @@ assets = {a["name"]: a["digest"] for a in release["assets"] if a["state"] == "up
 text = f'''class GitRunway < Formula
   desc "Local Git merge queue for parallel coding agents"
   homepage "https://github.com/rokartur/git-runway"
-  version "{version}"
   license "MIT"
 '''
 for os, target in [("macos", "apple-darwin"), ("linux", "unknown-linux-musl")]:
@@ -30,7 +29,7 @@ for os, target in [("macos", "apple-darwin"), ("linux", "unknown-linux-musl")]:
         if not digest or not re.fullmatch("sha256:[0-9a-f]{64}", digest):
             sys.exit(f"Missing SHA-256 for {name}")
         text += f'''    on_{arch} do
-      url "https://github.com/rokartur/git-runway/releases/download/v#{{version}}/{name}"
+      url "https://github.com/rokartur/git-runway/releases/download/v{version}/{name}"
       sha256 "{digest[7:]}"
     end
 '''
