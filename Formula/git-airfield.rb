@@ -5,25 +5,25 @@ class GitAirfield < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rokartur/git-airfield/releases/download/v0.3.0/git-airfield-aarch64-apple-darwin.tar.gz"
-      sha256 "5cb7443328b3124153223c4052f1d33afa9e5e79ab31f650a4fcbc2fb5fbedf2"
+      url "https://github.com/rokartur/git-airfield/releases/download/v0.3.1/git-airfield-aarch64-apple-darwin.tar.gz"
+      sha256 "cb044661199b633a0309cc3b3f8c82c0151f326c9cfd484ce636bac66830d0ae"
     end
 
     on_intel do
-      url "https://github.com/rokartur/git-airfield/releases/download/v0.3.0/git-airfield-x86_64-apple-darwin.tar.gz"
-      sha256 "9bc53677bc1dabf4a54d622219fe344a82f54b9116d12a4a4068194f2f2183c1"
+      url "https://github.com/rokartur/git-airfield/releases/download/v0.3.1/git-airfield-x86_64-apple-darwin.tar.gz"
+      sha256 "05a47641c534e9578bb87e6ec85af402c71e3fb86e5a3fd54b9ef87f0dbb1112"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rokartur/git-airfield/releases/download/v0.3.0/git-airfield-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "9ed7a2dc2efc97d32fd808892ffddc3224dfed5c711a44ca7e3beb4a624d4a45"
+      url "https://github.com/rokartur/git-airfield/releases/download/v0.3.1/git-airfield-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1211a4966815bd04d2b5d5259c64c2bb085b3ea362aa98de235a97cda503c138"
     end
 
     on_intel do
-      url "https://github.com/rokartur/git-airfield/releases/download/v0.3.0/git-airfield-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2bee83c4ae9baba66c6023d3ca27450ac26f48340dfad01c75ecfc239bf53629"
+      url "https://github.com/rokartur/git-airfield/releases/download/v0.3.1/git-airfield-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a9338cb024a221deb796c99c4d8370be11b94ab9d6409cc1a6f9dc559be6868c"
     end
   end
 
